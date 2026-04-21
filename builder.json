@@ -1,0 +1,17 @@
+{
+  "project": "copa2026_app",
+  "platform": "ios",
+  "github": {
+    "owner": "profpersonal84-sudo",
+    "repo": "copa2026_app"
+  },
+  "ios": {
+    "path": "ios"
+  },
+  "flutter": {
+    "version": "3.41.5",
+    "watch": {}
+  },
+  "reactNative": {},
+  "mobai": {}
+}
