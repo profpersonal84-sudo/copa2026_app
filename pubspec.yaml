@@ -1,0 +1,30 @@
+name: copa_2026
+description: Simulador da Copa do Mundo 2026
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Ícones
+  cupertino_icons: ^1.0.6
+
+  # Banco de dados local
+  sqflite: ^2.3.0
+  path: ^1.9.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Pacote para publicar no AppHost (appho.st)
+  flutter_app_host: ^0.5.0
+
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
